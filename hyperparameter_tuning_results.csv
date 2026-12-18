@@ -1,0 +1,5 @@
+Model,Cross Validation Accuracy (%)
+Original Decision Tree,78.01020408163266
+Tuned Decision Tree,81.31802721088435
+Original Random Forest,85.04251700680271
+Tuned Random Forest,85.87585034013605
